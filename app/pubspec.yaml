@@ -1,0 +1,27 @@
+name: voicemate
+description: "VoiceMate: A Federated Learning-Based Personalized Voice Assistant for Android"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^7.0.0
+  url_launcher: ^6.3.0
+  permission_handler: ^11.3.1
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/seed_intents.json

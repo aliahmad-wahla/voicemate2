@@ -1,0 +1,45 @@
+{
+  "intents": ["open_app", "call_contact", "send_sms", "web_search", "tell_time", "show_history"],
+  "examples": {
+    "open_app": [
+      "open whatsapp", "launch camera", "start youtube", "open chrome", "open settings app",
+      "launch the calculator", "open gmail", "start spotify", "go to facebook app", "run the clock app",
+      "open my gallery", "please open instagram", "launch maps", "open the play store", "start the music player",
+      "open telegram", "launch calendar", "open files", "can you open snapchat", "open the browser"
+    ],
+    "call_contact": [
+      "call ali", "phone mom", "dial 03001234567", "call dad", "ring junaid",
+      "make a call to ahmed", "call my brother", "please call sara", "dial the number 0312345678", "phone the doctor",
+      "call hassan now", "give a call to usman", "call mother", "ring my friend bilal", "can you call zain",
+      "start a call with ayesha", "call 911", "phone uncle", "dial home", "call office"
+    ],
+    "send_sms": [
+      "send message to ali saying hello", "text mom i am late", "send sms to dad that i reached", "message junaid are you free",
+      "send a text to sara saying good morning", "sms ahmed call me back", "text hassan where are you", "send a message to usman saying thanks",
+      "message my brother dinner is ready", "write a message to bilal", "send text to zain saying ok", "text ayesha see you tomorrow",
+      "send an sms to uncle", "message 03001234567 hello", "text dad happy birthday", "send a message to mom saying i love you",
+      "compose a text to ali", "sms sara meeting at five", "text office i will be late", "send message to doctor"
+    ],
+    "web_search": [
+      "search for pizza near me", "google weather in lahore", "look up python tutorials", "search how to cook biryani",
+      "find news about cricket", "search the web for flutter", "google federated learning", "look up the meaning of privacy",
+      "search for best mobile phones", "search latest news", "find recipes for dinner", "google how tall is mount everest",
+      "look up train timings", "search university admission", "web search machine learning", "find a nearby hospital",
+      "search for cheap flights", "google kfueit", "look for exam results", "search youtube videos about science"
+    ],
+    "tell_time": [
+      "what time is it", "tell me the time", "what is the date today", "what is today's date",
+      "current time please", "what day is it", "show me the date", "time now",
+      "tell me today's date", "what's the time", "which day is today", "do you know the time",
+      "what is the time right now", "give me the current date", "check the time", "what date is it today",
+      "time please", "tell the date", "what is the day today", "how late is it"
+    ],
+    "show_history": [
+      "show history", "show my command history", "open history", "show previous commands",
+      "what did i say before", "show my corrections", "list my past commands", "view history",
+      "show recent commands", "display command log", "go to history", "see my earlier commands",
+      "show saved corrections", "history please", "show what i asked earlier", "open command history",
+      "show past activity", "show my command list", "view my corrections", "show me my history"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+app/android/
+app/build/
+app/.dart_tool/
+server/state.json
+__pycache__/
